@@ -127,6 +127,8 @@ This work relies on the following technologies, services and libraries:
  - [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
  - [Telerik Code Converter](https://converter.telerik.com/)
  - [Json.NET](https://www.newtonsoft.com/json)
+ - [Visual Studio SDK](https://learn.microsoft.com/en-us/visualstudio/extensibility/visual-studio-sdk) by Microsoft.
+ - [Carlos Quintero (MZ-Tools)](https://www.visualstudioextensibility.com/2013/07/) — technical reference for obtaining an EnvDTE.DTE instance from a Visual Studio package.
 
 ## ⚠️ Disclaimer
 
